@@ -1,4 +1,4 @@
-```html
+
 <br clear="both">
 
 <h1 align="center">👋 Hey, I'm Vivek</h1>
@@ -186,4 +186,4 @@
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=er-vivekkhedkar.er-vivekkhedkar" alt="Profile views" />
 </div>
-```
+
